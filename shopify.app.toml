@@ -2,7 +2,7 @@
 
 client_id = "5b3abcc47959078fa9ef4be6fdd446aa"
 name = "dominexis-engineNew"
-application_url = "https://example.com"
+application_url = "https://dominexis-engine-production.up.railway.app"
 embedded = true
 
 [build]
@@ -25,7 +25,11 @@ api_version = "2026-07"
 scopes = "write_products,write_metaobjects,write_metaobject_definitions"
 
 [auth]
-redirect_urls = [ "https://example.com/api/auth" ]
+redirect_urls = [
+  "https://dominexis-engine-production.up.railway.app/auth/callback",
+  "https://dominexis-engine-production.up.railway.app/auth/shopify/callback",
+  "https://dominexis-engine-production.up.railway.app/api/auth/callback"
+]
 
 [product.metafields.app.demo_info]
 type = "single_line_text_field"
